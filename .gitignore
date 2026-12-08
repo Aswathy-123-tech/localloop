@@ -87,3 +87,6 @@ ios/build/
 
 # VS Code (optional)
 .vscode/
+# Firebase configuration
+google-services.json
+GoogleService-Info.plist
